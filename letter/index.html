@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Open Me!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="envelope-wrapper">
+            <div class="envelope">
+                <div class="letter">
+                    <div class="text">
+                        <strong>Hii Tian,</strong>
+                        <p>
+                            I’ve only known you for five months, but in that short time you’ve filled my life with so much happiness, love, gentleness and care. I will always be grateful for you. 🩷🩵
+                        </p>
+                        
+                    </div>
+                    <div>
+                        <a href="index2.html" class="btn">Next</a>
+                    </div>
+                </div>
+            </div>
+            <div class="heart"></div>
+        </div>
+    </div>
+    <script>
+        const envelope = document.querySelector('.envelope-wrapper');
+        envelope.addEventListener('click', () => {
+            envelope.classList.toggle('flap');
+        })      
+    </script>
+</body>
+</html>
